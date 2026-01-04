@@ -28,7 +28,7 @@ st.info(process_descriptions[process_type])
 
 # Calculate button
 if st.button("Calculate"):
-    api_url = f"https://clearplot-backend.onrender.com/{process_type}?T0={T0}&V0={V0}&n_points={n_points}"
+    api_url = f"https://clearplot-backend.onrender.com/process/{process_type}?T0={T0}&V0={V0}&n_points={n_points}"
     
     with st.spinner("Calculating points..."):
         try:
